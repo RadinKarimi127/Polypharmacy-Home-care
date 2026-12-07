@@ -34,7 +34,7 @@ All files are CSV, identifiers are character strings and dates use `YYYY-MM-DD`.
 | `events.csv` | `patid`, `event_date`, `event_type` (hosp, fall, constipation, incontinence) |
 | `assessments.csv` (optional) | `patid`, `first_poly_date` (one row per cohort member; missing only if never exposed during observed follow-up) |
 
-The eFI and CCI scoring functions accept separate patient-level flag tables with one row per patient and binary columns for the validated deficits or conditions. Use the resulting categories to prepare `covariates.csv`. Clinical-code mapping and hierarchy resolution are performed when preparing the input tables. The approved birth-date/age derivation, complete eligibility flags, HES admission filters, ADE phenotypes, medication inclusion flags and longitudinal assessment dates are upstream inputs.
+The eFI and CCI scoring functions accept separate patient-level flag tables with one row per patient and binary columns for the validated deficits or conditions. Use the resulting categories to prepare `covariates.csv`. Clinical-code mapping and hierarchy resolution are performed when preparing the input tables. The approved birth-date/age derivation, complete eligibility flags, HES admission filters, ADE types, medication inclusion flags and longitudinal assessment dates are upstream inputs.
 
 ## Repository scope
 
