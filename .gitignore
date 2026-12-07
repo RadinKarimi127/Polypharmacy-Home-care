@@ -1,0 +1,16 @@
+# Local research data and outputs
+/data/
+/input/
+/inputs/
+/output/
+/outputs/
+*.csv
+*.rds
+*.RData
+*.rda
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
